@@ -60,7 +60,7 @@ public class Francesco {
 | Project | Description | Stack |
 |---|---|---|
 | 🗓️ **FlowAlp Shift** | Staff scheduling for event teams: shift planning, role assignment, real-time confirmations | Spring · Angular · MySQL |
-| 🌐 **[Personal website](https://github.com/FrancescoRanghetti/personal-website)** | My portfolio site | _in progress_ |
+| 🌐 **[Personal website](https://francescoranghetti.ch)** | My portfolio site | _in progress_ |
 | 🧭 **Pathfinder** _(WIP)_ | Algorithm to find the fastest route from A to B | Java |
 
 ---
